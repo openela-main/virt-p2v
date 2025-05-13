@@ -9,9 +9,9 @@
 Summary:       Convert a physical machine to run on KVM
 Name:          virt-p2v
 Epoch:         1
-Version:       1.42.2
-Release:       1.1%{?dist}
-License:       GPLv2+
+Version:       1.42.4
+Release:       1%{?dist}
+License:       GPL-2.0-or-later AND LGPL-2.0-or-later
 
 # virt-p2v works only on x86_64 at the moment.  It requires porting
 # to properly detect the hardware on other architectures, and furthermore
@@ -119,6 +119,10 @@ rm $RPM_BUILD_ROOT%{_mandir}/man1/p2v-release-notes.1*
 
 
 %changelog
+* Tue Nov 05 2024 Richard W.M. Jones <rjones@redhat.com> - 1:1.42.4-1
+- New upstream version 1.42.4
+  resolves: RHEL-65495, RHEL-65611
+
 * Wed Aug 03 2022 Richard W.M. Jones <rjones@redhat.com> - 1:1.42.2-1.1
 - New upstream release 1.42.2
 - Synchronise with Fedora 37:
